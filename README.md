@@ -1,8 +1,10 @@
-# zwrt-datad
+# zwrt-datad — Unified Data and Control Service for ZTE ARM64 5G Routers
+
+**[English README](README_EN.md)** · [Latest release](https://github.com/33333s/zwrt-datad/releases/latest) · [API documentation](docs/API.md)
+
+A Rust service that normalizes model-specific firmware interfaces into stable JSON and SSE APIs for WebUI, device displays, scripts, and remote management tools.
 
 面向中兴 ARM64 5G 路由设备的统一数据与控制服务。
-
-[English](README_EN.md) · [最新版本](https://github.com/33333s/zwrt-datad/releases/latest) · [API 文档](docs/API.md)
 
 ## 项目介绍
 
